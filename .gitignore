@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual envs
+.venv/
+venv/
+.env
+
+# Build / packaging artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Logs
+*.log
+
+# Your timestamp backup files
+*.bak_*
+*~

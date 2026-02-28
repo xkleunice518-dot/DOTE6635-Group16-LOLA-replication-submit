@@ -1,0 +1,2 @@
+Random guess accuracy: 33.81%
+LoRA(Llama3) winner accuracy: 45.48%

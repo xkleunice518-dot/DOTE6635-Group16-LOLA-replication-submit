@@ -1,0 +1,7 @@
+python: 3.12.3 (main, Jan 22 2026, 20:57:42) [GCC 13.3.0]
+platform: Linux-6.8.0-101-generic-x86_64-with-glibc2.39
+torch: 2.10.0+cu128
+torch.version.cuda: 12.8
+cuda available: True
+device_count: 1
+device0: NVIDIA A100-SXM4-80GB
