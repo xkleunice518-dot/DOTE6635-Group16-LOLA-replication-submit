@@ -1,6 +1,6 @@
-# LOLA Replication Package (DOTE6635) — Paper-Aligned Offline Reproduction
+# LOLA Replication Package (DOTE6635) 
 
-This repository contains a **paper-aligned replication package** for an offline reproduction workflow:
+This repository contains a replication package for an offline reproduction workflow:
 - Upworthy headline-test filtering + dataset splits
 - LoRA fine-tuning (Llama-3-8B) for CTR prediction (sequence regression/classification head)
 - Paper-aligned evaluation artifacts:
